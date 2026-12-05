@@ -1,0 +1,57 @@
+<resources>
+    <!-- Home -->
+    <string name="home_subtitle">বাংলাদেশ আবিষ্কার করুন, শুরু ঢাকা থেকে</string>
+    <string name="browse_button">ঢাকার দর্শনীয় স্থান দেখুন</string>
+    <string name="change_language">ভাষা পরিবর্তন করুন</string>
+
+    <!-- List -->
+    <string name="list_title">ঢাকার দর্শনীয় স্থান</string>
+    <string name="search_hint">নাম বা ধরন দিয়ে খুঁজুন</string>
+    <string name="list_empty">কোনো স্থান পাওয়া যায়নি।</string>
+
+    <!-- Categories -->
+    <string-array name="category_filter_names">
+        <item>সব</item>
+        <item>ঐতিহাসিক</item>
+        <item>সাংস্কৃতিক</item>
+        <item>প্রাকৃতিক</item>
+    </string-array>
+    <string name="category_historical">ঐতিহাসিক</string>
+    <string name="category_cultural">সাংস্কৃতিক</string>
+    <string name="category_natural">প্রাকৃতিক</string>
+    <string name="category_other">অন্যান্য</string>
+
+    <!-- Detail screen -->
+    <string name="detail_no_image">এখনো কোনো ছবি নেই</string>
+    <string name="detail_image_description">দর্শনীয় স্থানের ছবি</string>
+    <string name="detail_label_location">অবস্থান</string>
+    <string name="detail_label_about">বিবরণ</string>
+    <string name="detail_no_description">বিবরণ শীঘ্রই যোগ করা হবে।</string>
+    <string name="detail_coordinates">স্থানাঙ্ক: %1$s, %2$s</string>
+    <string name="detail_no_coordinates">সঠিক স্থানাঙ্ক এখনো পাওয়া যায়নি।</string>
+    <string name="button_open_map">মানচিত্রে খুলুন</string>
+    <string name="map_search_by_name">সঠিক স্থানাঙ্ক নেই, তাই মানচিত্রে নাম দিয়ে খোঁজা হবে। ফলাফল যাচাই করে নিন।</string>
+    <string name="map_app_not_found">এই ডিভাইসে কোনো মানচিত্র অ্যাপ পাওয়া যায়নি।</string>
+    <string name="attraction_not_found">স্থানটি পাওয়া যায়নি।</string>
+    <!-- Translator -->
+    <string name="translator_button">অনুবাদক</string>
+    <string name="translator_title">অনুবাদক</string>
+    <string name="translator_from">যে ভাষা থেকে</string>
+    <string name="translator_to">যে ভাষায়</string>
+    <string name="translator_swap">ভাষা অদলবদল করুন</string>
+    <string name="translator_input_hint">এখানে লিখুন বা বলুন</string>
+    <string name="translator_speak">বলুন</string>
+    <string name="translator_translate">অনুবাদ করুন</string>
+    <string name="translator_result_hint">অনুবাদ এখানে দেখা যাবে</string>
+    <string name="translator_copy">অনুবাদ কপি করুন</string>
+    <string name="translator_note">যান্ত্রিক অনুবাদে ভুল থাকতে পারে। গুরুত্বপূর্ণ বাক্য আবার যাচাই করে নিন।</string>
+    <string name="translator_downloading">ভাষার ডেটা ডাউনলোড হচ্ছে (প্রতি ভাষায় প্রায় ৩০ MB, শুধু প্রথমবার)…</string>
+    <string name="translator_translating">অনুবাদ হচ্ছে…</string>
+    <string name="translator_download_failed">ভাষার ডেটা ডাউনলোড করা যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।</string>
+    <string name="translator_failed">অনুবাদ ব্যর্থ হয়েছে। আবার চেষ্টা করুন।</string>
+    <string name="translator_enter_text">আগে কিছু লিখুন বা বলুন।</string>
+    <string name="translator_speak_prompt">এখন বলুন</string>
+    <string name="translator_speech_unavailable">এই ডিভাইসে কথা শনাক্তকরণ পাওয়া যায়নি।</string>
+    <string name="translator_nothing_to_copy">কপি করার মতো কিছু নেই।</string>
+    <string name="translator_copied">অনুবাদ কপি করা হয়েছে।</string>
+</resources>

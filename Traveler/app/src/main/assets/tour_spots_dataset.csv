@@ -1,0 +1,192 @@
+﻿division_en,district_en,upazila_en,division_bn,district_bn,upazila_bn,area_type,spot_name_en,spot_name_bn,category,description,latitude,longitude,coord_source
+Dhaka,Dhaka,Lalbagh,ঢাকা,ঢাকা,লালবাগ,thana,Lalbagh Fort,লালবাগ কেল্লা,historical,,23.718839,90.388349,osm_bn
+Dhaka,Dhaka,Lalbagh,ঢাকা,ঢাকা,লালবাগ,thana,Dhakeshwari Temple,ধাকেশ্বরী মন্দির,religious,,,,
+Dhaka,Dhaka,Kotwali,ঢাকা,ঢাকা,কোতোয়ালী,thana,Ahsan Manzil,আহসান মঞ্জিল,historical,,23.708554,90.40615,osm_en
+Dhaka,Dhaka,Kotwali,ঢাকা,ঢাকা,কোতোয়ালী,thana,Armenian Church,আর্মেনিয়ান চার্চ,heritage,,,,
+Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,thana,Ramna Park,রমনা পার্ক,park,,23.737848,90.400714,osm_bn
+Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,thana,Shaheed Minar,শহীদ মিনার,memorial,,,,
+Dhaka,Dhaka,Savar,ঢাকা,ঢাকা,সাভার,upazila,National Martyrs' Memorial,জাতীয় স্মৃতিসৌধ,memorial,,23.912453,90.255533,osm_bn
+Dhaka,Dhaka,Tejgaon,ঢাকা,ঢাকা,তেজগাঁও,,Hatirjheel,হাতিরঝিল,recreation,,,,
+Dhaka,Dhaka,Agargaon,ঢাকা,ঢাকা,আগারগাঁও,,Liberation War Museum,মুক্তিযুদ্ধ জাদুঘর,museum,,23.775595,90.369509,osm_en
+Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,,Bangladesh National Museum,জাতীয় জাদুঘর,museum,,23.737537,90.394288,osm_en
+Dhaka,Dhaka,Sher-e-Bangla Nagar,ঢাকা,ঢাকা,শেরেবাংলা নগর,,Jatiya Sangsad Bhaban,জাতীয় সংসদ ভবন,landmark,,23.76229,90.378544,osm_bn
+Dhaka,Dhaka,Bangshal,ঢাকা,ঢাকা,বংশাল,,Star Mosque,তারা মসজিদ,religious,,,,
+Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,,Curzon Hall,কার্জন হল,historical,,,,
+Dhaka,Dhaka,Mirpur,ঢাকা,ঢাকা,মিরপুর,,Bangladesh National Zoo,ঢাকা চিড়িয়াখানা,zoo,,23.812223,90.346923,osm_en
+Dhaka,Dhaka,Mirpur,ঢাকা,ঢাকা,মিরপুর,,National Botanical Garden,জাতীয় উদ্ভিদ উদ্যান,park,,23.819963,90.347265,osm_bn
+Dhaka,Dhaka,Paltan,ঢাকা,ঢাকা,পল্টন,,Baitul Mukarram National Mosque,বায়তুল মোকাররম জাতীয় মসজিদ,religious,,,,
+Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,,Suhrawardy Udyan,সোহরাওয়ার্দী উদ্যান,park,,23.732737,90.398427,osm_bn
+Dhaka,Dhaka,Kotwali,ঢাকা,ঢাকা,কোতোয়ালী,,Sadarghat River Front,সদরঘাট,riverfront,,,,
+Dhaka,Faridpur,Faridpur Sadar,ঢাকা,ফরিদপুর,ফরিদপুর সদর,upazila,,পদ্মা নদীর তীর,riverfront,,,,
+Dhaka,Faridpur,Faridpur Sadar,ঢাকা,ফরিদপুর,ফরিদপুর সদর,,Jasimuddin's House,পল্লীকবি জসীমউদ্দীনের বাড়ি,heritage,,,,
+Dhaka,Gazipur,Sreepur,ঢাকা,গাজীপুর,শ্রীপুর,upazila,Bhawal National Park,ভাওয়াল জাতীয় উদ্যান,nature,,24.090313,90.407285,osm_bn
+Dhaka,Gazipur,Sreepur,ঢাকা,গাজীপুর,শ্রীপুর,,Bangabandhu Sheikh Mujib Safari Park,বঙ্গবন্ধু শেখ মুজিব সাফারি পার্ক,safari park,,24.171229,90.382957,osm_bn
+Dhaka,Gazipur,Gazipur Sadar,ঢাকা,গাজীপুর,গাজীপুর সদর,,Nuhash Polli,নুহাশ পল্লী,recreation,,24.161076,90.363725,osm_bn
+Dhaka,Gazipur,Joydebpur,ঢাকা,গাজীপুর,জয়দেবপুর,,Bhawal Rajbari,ভাওয়াল রাজবাড়ি,historical,,,,
+Dhaka,Gopalganj,Tungipara,ঢাকা,গোপালগঞ্জ,টুঙ্গিপাড়া,upazila,Mausoleum of Sheikh Mujibur Rahman,বঙ্গবন্ধু শেখ মুজিবুর রহমানের সমাধিসৌধ,memorial,,,,
+Dhaka,Kishoreganj,Kishoreganj Sadar,ঢাকা,কিশোরগঞ্জ,কিশোরগঞ্জ সদর,upazila,Sholakia Eidgah,শোলাকিয়া ঈদগাহ,religious,,,,
+Dhaka,Kishoreganj,Mithamoin,ঢাকা,কিশোরগঞ্জ,মিঠামইন,upazila,,হাওর ভিউপয়েন্ট,haor,,,,
+Dhaka,Kishoreganj,Nikli,ঢাকা,কিশোরগঞ্জ,নিকলি,,Nikli Haor,নিকলি হাওর,nature,,,,
+Dhaka,Kishoreganj,Pakundia,ঢাকা,কিশোরগঞ্জ,পাকুন্দিয়া,,Egarosindur Fort,এগারসিন্দুর দুর্গ,historical,,,,
+Dhaka,Madaripur,Shibchar,ঢাকা,মাদারীপুর,শিবচর,upazila,Padma Bridge,পদ্মা সেতু দক্ষিণ প্রান্ত ভিউপয়েন্ট,viewpoint,,,,
+Dhaka,Manikganj,Saturia,ঢাকা,মানিকগঞ্জ,সাটুরিয়া,upazila,Baliati Palace,বালিয়াটি জমিদার বাড়ি,historical,,23.9947,90.0424,osm_en
+Dhaka,Manikganj,Shibalaya,ঢাকা,মানিকগঞ্জ,শিবালয়,,Teota Zamindar Bari,তেওতা জমিদার বাড়ি,historical,,,,
+Dhaka,Munshiganj,Munshiganj Sadar,ঢাকা,মুন্সীগঞ্জ,মুন্সীগঞ্জ সদর,upazila,Idrakpur Fort,ইদ্রাকপুর কেল্লা,historical,,23.547369,90.5337,osm_bn
+Dhaka,Munshiganj,Munshiganj Sadar,ঢাকা,মুন্সীগঞ্জ,মুন্সীগঞ্জ সদর,,Baba Adam Mosque,বাবা আদম মসজিদ,religious,,,,
+Dhaka,Munshiganj,Munshiganj Sadar,ঢাকা,মুন্সীগঞ্জ,মুন্সীগঞ্জ সদর,,"Atish Dipankar Birthplace, Bikrampur",অতীশ দীপঙ্কর জন্মস্থান (বিক্রমপুর),heritage,,,,
+Dhaka,Narayanganj,Sonargaon,ঢাকা,নারায়ণগঞ্জ,সোনারগাঁ,upazila,Panam City,পানাম নগর,historical,,23.656015,90.604188,osm_bn
+Dhaka,Narayanganj,Sonargaon,ঢাকা,নারায়ণগঞ্জ,সোনারগাঁ,upazila,Bangladesh Folk Arts and Crafts Museum,বাংলাদেশ লোক ও কারুশিল্প জাদুঘর,museum,,,,
+Dhaka,Narayanganj,Sonargaon,ঢাকা,নারায়ণগঞ্জ,সোনারগাঁ,,Banglar Taj Mahal,বাংলার তাজমহল,landmark,,,,
+Dhaka,Narayanganj,Rupganj,ঢাকা,নারায়ণগঞ্জ,রূপগঞ্জ,,Murapara Rajbari,মুড়াপাড়া জমিদার বাড়ি,historical,,,,
+Dhaka,Narsingdi,Belabo,ঢাকা,নরসিংদী,বেলাবো,upazila,Wari-Bateshwar,ওয়ারী-বটেশ্বর প্রত্নস্থান,archaeology,,,,
+Dhaka,Rajbari,Goalanda,ঢাকা,রাজবাড়ী,গোয়ালন্দ,upazila,Goalanda Ghat,গোয়ালন্দ ঘাট,riverfront,,,,
+Dhaka,Shariatpur,Zajira,ঢাকা,শরীয়তপুর,জাজিরা,upazila,Padma Bridge,পদ্মা সেতু জাজিরা প্রান্ত,viewpoint,,,,
+Dhaka,Tangail,Madhupur,ঢাকা,টাঙ্গাইল,মধুপুর,upazila,Madhupur National Park,মধুপুর জাতীয় উদ্যান,nature,,24.689784,90.091976,osm_bn
+Dhaka,Tangail,Tangail Sadar,ঢাকা,টাঙ্গাইল,টাঙ্গাইল সদর,upazila,Karatia Zamindar Bari,করটিয়া জমিদার বাড়ি,historical,,,,
+Dhaka,Tangail,Delduar,ঢাকা,টাঙ্গাইল,দেলদুয়ার,,Atia Mosque,আতিয়া মসজিদ,religious,,,,
+Dhaka,Tangail,Gopalpur,ঢাকা,টাঙ্গাইল,গোপালপুর,,201 Dome Mosque,২০১ গম্বুজ মসজিদ,religious,,,,
+Chattogram,Bandarban,Bandarban Sadar,চট্টগ্রাম,বান্দরবান,বান্দরবান সদর,upazila,Nilachal,নীলাচল,hill,,,,
+Chattogram,Bandarban,Bandarban Sadar,চট্টগ্রাম,বান্দরবান,বান্দরবান সদর,upazila,Nilgiri,নীলগিরি,hill,,,,
+Chattogram,Bandarban,Bandarban Sadar,চট্টগ্রাম,বান্দরবান,বান্দরবান সদর,upazila,Chimbuk Hill,চিম্বুক পাহাড়,hill,,,,
+Chattogram,Bandarban,Ruma,চট্টগ্রাম,বান্দরবান,রুমা,upazila,Boga Lake,বগালেক,lake,,,,
+Chattogram,Bandarban,Ruma,চট্টগ্রাম,বান্দরবান,রুমা,upazila,Keokradong,কেওক্রাডং,hill,,21.949876,92.514521,osm_bn
+Chattogram,Bandarban,Thanchi,চট্টগ্রাম,বান্দরবান,থানচি,,Nafakhum Waterfall,নাফাখুম জলপ্রপাত,waterfall,,21.720222,92.533344,osm_bn
+Chattogram,Bandarban,Bandarban Sadar,চট্টগ্রাম,বান্দরবান,বান্দরবান সদর,,Buddha Dhatu Jadi (Golden Temple),স্বর্ণ মন্দির,religious,,,,
+Chattogram,Bandarban,Bandarban Sadar,চট্টগ্রাম,বান্দরবান,বান্দরবান সদর,,Shoilo Propat,শৈল প্রপাত,waterfall,,,,
+Chattogram,Bandarban,Bandarban Sadar,চট্টগ্রাম,বান্দরবান,বান্দরবান সদর,,Meghla Tourism Complex,মেঘলা পর্যটন কেন্দ্র,recreation,,,,
+Chattogram,Brahmanbaria,Brahmanbaria Sadar,চট্টগ্রাম,ব্রাহ্মণবাড়িয়া,ব্রাহ্মণবাড়িয়া সদর,upazila,,তিতাস নদী ভিউপয়েন্ট,riverfront,,,,
+Chattogram,Brahmanbaria,Brahmanbaria Sadar,চট্টগ্রাম,ব্রাহ্মণবাড়িয়া,ব্রাহ্মণবাড়িয়া সদর,,Kal Bhairab Temple,কাল ভৈরব মন্দির,religious,,23.985928,91.112921,osm_en
+Chattogram,Chandpur,Chandpur Sadar,চট্টগ্রাম,চাঁদপুর,চাঁদপুর সদর,upazila,,ত্রিনদীর মোহনা,riverfront,,,,
+Chattogram,Chattogram,Patenga,চট্টগ্রাম,চট্টগ্রাম,পতেঙ্গা,thana,Patenga Beach,পতেঙ্গা সমুদ্র সৈকত,beach,,,,
+Chattogram,Chattogram,Sitakunda,চট্টগ্রাম,চট্টগ্রাম,সীতাকুণ্ড,upazila,Chandranath Hill,চন্দ্রনাথ পাহাড় ও মন্দির,hill,,,,
+Chattogram,Chattogram,Sitakunda,চট্টগ্রাম,চট্টগ্রাম,সীতাকুণ্ড,upazila,Guliakhali Beach,গুলিয়াখালী সমুদ্র সৈকত,beach,,,,
+Chattogram,Chattogram,Mirsharai,চট্টগ্রাম,চট্টগ্রাম,মীরসরাই,upazila,Khoiyachora Waterfall,খৈয়াছড়া ঝর্ণা,waterfall,,,,
+Chattogram,Chattogram,Mirsharai,চট্টগ্রাম,চট্টগ্রাম,মীরসরাই,upazila,Mohamaya Lake,মহামায়া লেক,lake,,,,
+Chattogram,Chattogram,Khulshi,চট্টগ্রাম,চট্টগ্রাম,খুলশী,,Foy's Lake,ফয়'স লেক,lake,,22.372993,91.791887,osm_en
+Chattogram,Chattogram,Chattogram Sadar,চট্টগ্রাম,চট্টগ্রাম,চট্টগ্রাম সদর,,Commonwealth War Cemetery,কমনওয়েলথ ওয়ার সিমেট্রি,historical,,,,
+Chattogram,Chattogram,Chattogram Sadar,চট্টগ্রাম,চট্টগ্রাম,চট্টগ্রাম সদর,,Batali Hill,বাটালি হিল,hill,,,,
+Chattogram,Chattogram,Anwara,চট্টগ্রাম,চট্টগ্রাম,আনোয়ারা,,Parki Sea Beach,পারকি সমুদ্র সৈকত,beach,,,,
+Chattogram,Chattogram,Sitakunda,চট্টগ্রাম,চট্টগ্রাম,সীতাকুণ্ড,,Bhatiary Lake,ভাটিয়ারী লেক,lake,,,,
+Chattogram,Cox's Bazar,Cox's Bazar Sadar,চট্টগ্রাম,কক্সবাজার,কক্সবাজার সদর,upazila,Cox's Bazar Sea Beach,কক্সবাজার সমুদ্র সৈকত,beach,,,,
+Chattogram,Cox's Bazar,Cox's Bazar Sadar,চট্টগ্রাম,কক্সবাজার,কক্সবাজার সদর,upazila,Himchori,হিমছড়ি,waterfall,,,,
+Chattogram,Cox's Bazar,Ukhia,চট্টগ্রাম,কক্সবাজার,উখিয়া,upazila,Inani Beach,ইনানী বিচ,beach,,,,
+Chattogram,Cox's Bazar,Teknaf,চট্টগ্রাম,কক্সবাজার,টেকনাফ,upazila,Saint Martin's Island,সেন্ট মার্টিন দ্বীপ,island,,,,
+Chattogram,Cox's Bazar,Maheshkhali,চট্টগ্রাম,কক্সবাজার,মহেশখালী,,Maheshkhali Island,মহেশখালী দ্বীপ,island,,,,
+Chattogram,Cox's Bazar,Cox's Bazar Sadar,চট্টগ্রাম,কক্সবাজার,কক্সবাজার সদর,,Sonadia Island,সোনাদিয়া দ্বীপ,island,,,,
+Chattogram,Cox's Bazar,Chakaria,চট্টগ্রাম,কক্সবাজার,চকরিয়া,,Dulahazara Safari Park,ডুলাহাজরা সাফারি পার্ক,safari park,,,,
+Chattogram,Cox's Bazar,Ramu,চট্টগ্রাম,কক্সবাজার,রামু,,Ramu Buddhist Temple,রামু বৌদ্ধ বিহার,religious,,,,
+Chattogram,Cumilla,Cumilla Adarsha Sadar,চট্টগ্রাম,কুমিল্লা,কুমিল্লা আদর্শ সদর,upazila,Shalban Vihara,শালবন বিহার,archaeology,,,,
+Chattogram,Cumilla,Cumilla Adarsha Sadar,চট্টগ্রাম,কুমিল্লা,কুমিল্লা আদর্শ সদর,upazila,Mainamati Museum,ময়নামতি জাদুঘর,museum,,23.423594,91.137198,osm_bn
+Chattogram,Cumilla,Cumilla Adarsha Sadar,চট্টগ্রাম,কুমিল্লা,কুমিল্লা আদর্শ সদর,,Dharmasagar Dighi,ধর্মসাগর দীঘি,lake,,,,
+Chattogram,Feni,Sonagazi,চট্টগ্রাম,ফেনী,সোনাগাজী,upazila,,মুহুরী প্রজেক্ট,riverfront,,,,
+Chattogram,Feni,Feni Sadar,চট্টগ্রাম,ফেনী,ফেনী সদর,,Bijoy Singh Dighi,বিজয় সিংহ দীঘি,lake,,,,
+Chattogram,Khagrachari,Khagrachari Sadar,চট্টগ্রাম,খাগড়াছড়ি,খাগড়াছড়ি সদর,upazila,Alutila Cave,আলুটিলা গুহা,cave,,,,
+Chattogram,Khagrachari,Matiranga,চট্টগ্রাম,খাগড়াছড়ি,মাটিরাঙ্গা,upazila,Risang Waterfall,রিচাং ঝর্ণা,waterfall,,,,
+Chattogram,Khagrachari,Matiranga,চট্টগ্রাম,খাগড়াছড়ি,মাটিরাঙ্গা,,Debota Pukur,দেবতা পুকুর,lake,,,,
+Chattogram,Lakshmipur,Ramgati,চট্টগ্রাম,লক্ষ্মীপুর,রামগতি,upazila,,চর আলেকজান্ডার,char,,,,
+Chattogram,Noakhali,Hatiya,চট্টগ্রাম,নোয়াখালী,হাতিয়া,upazila,Nijhum Dwip,নিঝুম দ্বীপ,island,,,,
+Chattogram,Rangamati,Rangamati Sadar,চট্টগ্রাম,রাঙ্গামাটি,রাঙ্গামাটি সদর,upazila,Hanging Bridge,হ্যাংগিং ব্রিজ,bridge,,,,
+Chattogram,Rangamati,Rangamati Sadar,চট্টগ্রাম,রাঙ্গামাটি,রাঙ্গামাটি সদর,upazila,Rajban Vihara,রাজবন বিহার,religious,,,,
+Chattogram,Rangamati,Kaptai,চট্টগ্রাম,রাঙ্গামাটি,কাপ্তাই,upazila,Kaptai Lake,কাপ্তাই লেক,lake,,,,
+Chattogram,Rangamati,Baghaichhari,চট্টগ্রাম,রাঙ্গামাটি,বাঘাইছড়ি,upazila,Sajek Valley,সাজেক ভ্যালি,hill,,,,
+Chattogram,Rangamati,Barkal,চট্টগ্রাম,রাঙ্গামাটি,বরকল,,Subalong Waterfall,শুভলং ঝর্ণা,waterfall,,,,
+Sylhet,Habiganj,Chunarughat,সিলেট,হবিগঞ্জ,চুনারুঘাট,upazila,Satchari National Park,সাতছড়ি জাতীয় উদ্যান,nature,,24.117546,91.452496,osm_bn
+Sylhet,Habiganj,Chunarughat,সিলেট,হবিগঞ্জ,চুনারুঘাট,,Rema-Kalenga Wildlife Sanctuary,রেমা-কালেঙ্গা বন্যপ্রাণী অভয়ারণ্য,nature,,,,
+Sylhet,Moulvibazar,Kamolganj,সিলেট,মৌলভীবাজার,কমলগঞ্জ,upazila,Lawachara National Park,লাউয়াছড়া জাতীয় উদ্যান,nature,,24.329208,91.797609,osm_bn
+Sylhet,Moulvibazar,Kamolganj,সিলেট,মৌলভীবাজার,কমলগঞ্জ,upazila,Madhabpur Lake,মাধবপুর লেক,lake,,,,
+Sylhet,Moulvibazar,Barlekha,সিলেট,মৌলভীবাজার,বড়লেখা,upazila,Madhabkunda Waterfall,মাধবকুণ্ড ঝর্ণা,waterfall,,,,
+Sylhet,Moulvibazar,Juri,সিলেট,মৌলভীবাজার,জুড়ী,upazila,Hakaluki Haor,হাকালুকি হাওর,haor,,,,
+Sylhet,Moulvibazar,Sreemangal,সিলেট,মৌলভীবাজার,শ্রীমঙ্গল,,Sreemangal Tea Gardens,শ্রীমঙ্গল চা বাগান,tea garden,,,,
+Sylhet,Moulvibazar,Kamalganj,সিলেট,মৌলভীবাজার,কমলগঞ্জ,,Hum Hum Waterfall,হাম হাম জলপ্রপাত,waterfall,,,,
+Sylhet,Moulvibazar,Sreemangal,সিলেট,মৌলভীবাজার,শ্রীমঙ্গল,,Baikka Beel,বাইক্কা বিল,nature,,,,
+Sylhet,Sunamganj,Tahirpur,সিলেট,সুনামগঞ্জ,তাহিরপুর,upazila,Tanguar Haor,টাঙ্গুয়ার হাওর,haor,,,,
+Sylhet,Sunamganj,Tahirpur,সিলেট,সুনামগঞ্জ,তাহিরপুর,upazila,Jadukata River,জাদুকাটা নদী,river,,,,
+Sylhet,Sunamganj,Tahirpur,সিলেট,সুনামগঞ্জ,তাহিরপুর,,Niladri Lake (Tekerghat),নীলাদ্রি লেক,lake,,,,
+Sylhet,Sunamganj,Tahirpur,সিলেট,সুনামগঞ্জ,তাহিরপুর,,Shimul Bagan,শিমুল বাগান,nature,,25.177981,91.248623,osm_en
+Sylhet,Sylhet,Gowainghat,সিলেট,সিলেট,গোয়াইনঘাট,upazila,Jaflong,জাফলং,nature,,,,
+Sylhet,Sylhet,Gowainghat,সিলেট,সিলেট,গোয়াইনঘাট,upazila,Bichanakandi,বিছনাকান্দি,nature,,,,
+Sylhet,Sylhet,Gowainghat,সিলেট,সিলেট,গোয়াইনঘাট,upazila,Panthumai Waterfall,পান্থুমাই ঝর্ণা,waterfall,,,,
+Sylhet,Sylhet,Jaintiapur,সিলেট,সিলেট,জৈন্তাপুর,upazila,Lalakhal,লালাখাল,river,,,,
+Sylhet,Sylhet,Sylhet Sadar,সিলেট,সিলেট,সিলেট সদর,upazila,Shah Jalal Mazar,হযরত শাহজালাল (র.) মাজার,religious,,,,
+Sylhet,Sylhet,Sylhet Sadar,সিলেট,সিলেট,সিলেট সদর,upazila,Khadimnagar National Park,খাদিমনগর জাতীয় উদ্যান,nature,,24.954411,91.946621,osm_bn
+Sylhet,Sylhet,Gowainghat,সিলেট,সিলেট,গোয়াইনঘাট,,Ratargul Swamp Forest,রাতারগুল জলাবন,nature,,,,
+Sylhet,Sylhet,Sylhet Sadar,সিলেট,সিলেট,সিলেট সদর,,Shah Paran Mazar,শাহ পরাণের মাজার,religious,,,,
+Sylhet,Sylhet,Sylhet Sadar,সিলেট,সিলেট,সিলেট সদর,,Malnichhara Tea Garden,মালনীছড়া চা বাগান,tea garden,,,,
+Sylhet,Sylhet,Companiganj,সিলেট,সিলেট,কোম্পানীগঞ্জ,,Bholaganj White Stone,ভোলাগঞ্জ সাদা পাথর,nature,,,,
+Khulna,Bagerhat,Bagerhat Sadar,খুলনা,বাগেরহাট,বাগেরহাট সদর,upazila,Sixty Dome Mosque,ষাট গম্বুজ মসজিদ,religious,,22.674501,89.741822,osm_en
+Khulna,Bagerhat,Bagerhat Sadar,খুলনা,বাগেরহাট,বাগেরহাট সদর,upazila,Mazar of Khan Jahan Ali,খান জাহান আলীর মাজার,religious,,,,
+Khulna,Bagerhat,Mongla,খুলনা,বাগেরহাট,মংলা,upazila,Karamjal,করমজল পর্যটন কেন্দ্র,forest,,,,
+Khulna,Bagerhat,Bagerhat Sadar,খুলনা,বাগেরহাট,বাগেরহাট সদর,,Nine Dome Mosque,নয় গম্বুজ মসজিদ,religious,,22.658506,89.755442,osm_bn
+Khulna,Chuadanga,Damurhuda,খুলনা,চুয়াডাঙ্গা,দামুড়হুদা,upazila,,দর্শনা সীমান্ত,border,,,,
+Khulna,Jessore,Keshabpur,খুলনা,যশোর,কেশবপুর,upazila,,সাগরদাঁড়ি মাইকেল মধুসূদন জাদুঘর,museum,,,,
+Khulna,Jessore,Sharsha,খুলনা,যশোর,শার্শা,,Benapole Land Port,বেনাপোল স্থলবন্দর,border,,,,
+Khulna,Jhenaidah,Shailkupa,খুলনা,ঝিনাইদহ,শৈলকুপা,upazila,,শৈলকুপা জমিদার বাড়ি,historical,,,,
+Khulna,Khulna,Khulna Sadar,খুলনা,খুলনা,খুলনা সদর,upazila,,শহীদ হাদিস পার্ক,park,,22.815963,89.565873,osm_bn
+Khulna,Khulna,Koyra,খুলনা,খুলনা,কয়রা,upazila,Sundarbans,সুন্দরবন (খুলনা রেঞ্জ),forest,,,,
+Khulna,Kushtia,Kumarkhali,খুলনা,কুষ্টিয়া,কুমারখালী,upazila,,লালন শাহের আখড়া,religious,,,,
+Khulna,Kushtia,Kumarkhali,খুলনা,কুষ্টিয়া,কুমারখালী,upazila,Shilaidaha Kuthibari,শিলাইদহ কুঠিবাড়ি,historical,,23.919822,89.220085,osm_en
+Khulna,Magura,Mohammadpur,খুলনা,মাগুরা,মহম্মদপুর,upazila,,রাজা সীতারাম রায়ের প্রাসাদ,historical,,,,
+Khulna,Meherpur,Mujibnagar,খুলনা,মেহেরপুর,মুজিবনগর,upazila,Mujibnagar Memorial,মুজিবনগর স্মৃতিসৌধ,memorial,,,,
+Khulna,Narail,Lohagara,খুলনা,নড়াইল,লোহাগড়া,upazila,,লোহাগড়া জমিদার বাড়ি,historical,,,,
+Khulna,Narail,Narail Sadar,খুলনা,নড়াইল,নড়াইল সদর,,S. M. Sultan Complex,এসএম সুলতান কমপ্লেক্স,museum,,,,
+Khulna,Satkhira,Shyamnagar,খুলনা,সাতক্ষীরা,শ্যামনগর,upazila,Sundarbans,সুন্দরবন (সাতক্ষীরা রেঞ্জ),forest,,,,
+Rajshahi,Bogura,Shibganj,রাজশাহী,বগুড়া,শিবগঞ্জ,upazila,Mahasthangarh,মহাস্থানগড়,archaeology,,,,
+Rajshahi,Bogura,Shibganj,রাজশাহী,বগুড়া,শিবগঞ্জ,,Vasu Bihara,ভাসু বিহার,archaeology,,,,
+Rajshahi,Bogura,Bogura Sadar,রাজশাহী,বগুড়া,বগুড়া সদর,,Gokul Medh (Behular Bashor Ghar),গোকুল মেধ,archaeology,,24.935779,89.336427,osm_bn
+Rajshahi,Chapainawabganj,Shibganj,রাজশাহী,চাঁপাইনবাবগঞ্জ,শিবগঞ্জ,upazila,Choto Sona Mosque,ছোট সোনা মসজিদ,religious,,,,
+Rajshahi,Chapainawabganj,Shibganj,রাজশাহী,চাঁপাইনবাবগঞ্জ,শিবগঞ্জ,upazila,,গৌড়ের ধ্বংসাবশেষ,archaeology,,,,
+Rajshahi,Joypurhat,Panchbibi,রাজশাহী,জয়পুরহাট,পাঁচবিবি,upazila,,পাথরঘাটা প্রত্নস্থান,archaeology,,,,
+Rajshahi,Naogaon,Badalgachhi,রাজশাহী,নওগাঁ,বদলগাছী,upazila,Somapura Mahavihara,পাহাড়পুর বৌদ্ধ বিহার,archaeology,,25.031424,88.978166,osm_en
+Rajshahi,Naogaon,Manda,রাজশাহী,নওগাঁ,মান্দা,,Kusumba Mosque,কুসুম্বা মসজিদ,religious,,,,
+Rajshahi,Natore,Natore Sadar,রাজশাহী,নাটোর,নাটোর সদর,upazila,Uttara Gano Bhaban,উত্তরা গণভবন,historical,,,,
+Rajshahi,Natore,Natore Sadar,রাজশাহী,নাটোর,নাটোর সদর,,Natore Rajbari,নাটোর রাজবাড়ি,historical,,,,
+Rajshahi,Natore,Singra,রাজশাহী,নাটোর,সিংড়া,,Chalan Beel,চলনবিল,nature,,,,
+Rajshahi,Pabna,Ishwardi,রাজশাহী,পাবনা,ঈশ্বরদী,upazila,Hardinge Bridge,হার্ডিঞ্জ ব্রিজ,bridge,,,,
+Rajshahi,Pabna,Pabna Sadar,রাজশাহী,পাবনা,পাবনা সদর,,Jor Bangla Temple,জোড় বাংলা মন্দির,religious,,,,
+Rajshahi,Rajshahi,Puthia,রাজশাহী,রাজশাহী,পুঠিয়া,upazila,Puthia Rajbari,পুঠিয়া রাজবাড়ি ও মন্দির কমপ্লেক্স,historical,,24.361791,88.836682,osm_en
+Rajshahi,Rajshahi,Bagha,রাজশাহী,রাজশাহী,বাঘা,upazila,Bagha Mosque,বাঘা শাহী মসজিদ,religious,,,,
+Rajshahi,Rajshahi,Rajshahi Sadar,রাজশাহী,রাজশাহী,রাজশাহী সদর,upazila,Varendra Research Museum,বরেন্দ্র গবেষণা জাদুঘর,museum,,,,
+Rajshahi,Rajshahi,Rajshahi Sadar,রাজশাহী,রাজশাহী,রাজশাহী সদর,upazila,,পদ্মা নদীর পাড়,riverfront,,,,
+Rajshahi,Sirajganj,Tarash,রাজশাহী,সিরাজগঞ্জ,তারাশ,upazila,,তারাশ জমিদার বাড়ি,historical,,,,
+Rajshahi,Sirajganj,Sirajganj Sadar,রাজশাহী,সিরাজগঞ্জ,সিরাজগঞ্জ সদর,,Jamuna (Bangabandhu) Bridge,যমুনা সেতু,landmark,,,,
+Rangpur,Dinajpur,Kaharole,রংপুর,দিনাজপুর,কাহারোল,upazila,Kantajew Temple,কান্তজীর মন্দির,religious,,,,
+Rangpur,Dinajpur,Dinajpur Sadar,রংপুর,দিনাজপুর,দিনাজপুর সদর,upazila,Ramsagar,রামসাগর,lake,,,,
+Rangpur,Dinajpur,Nawabganj,রংপুর,দিনাজপুর,নবাবগঞ্জ,,Swapnapuri,স্বপ্নপুরী,amusement park,,,,
+Rangpur,Gaibandha,Phulchhari,রংপুর,গাইবান্ধা,ফুলছড়ি,upazila,,বালাসী ঘাট,riverfront,,,,
+Rangpur,Kurigram,Chilmari,রংপুর,কুড়িগ্রাম,চিলমারী,upazila,,চিলমারী নদীবন্দর,riverfront,,,,
+Rangpur,Lalmonirhat,Hatibandha,রংপুর,লালমনিরহাট,হাতীবান্ধা,upazila,Teesta Barrage,তিস্তা ব্যারেজ,viewpoint,,,,
+Rangpur,Lalmonirhat,Patgram,রংপুর,লালমনিরহাট,পাটগ্রাম,,Teen Bigha Corridor,তিন বিঘা করিডোর,landmark,,,,
+Rangpur,Nilphamari,Saidpur,রংপুর,নীলফামারী,সৈয়দপুর,upazila,,চিনি মসজিদ,religious,,,,
+Rangpur,Nilphamari,Nilphamari Sadar,রংপুর,নীলফামারী,নীলফামারী সদর,,Nilsagar,নীলসাগর,lake,,,,
+Rangpur,Panchagarh,Panchagarh Sadar,রংপুর,পঞ্চগড়,পঞ্চগড় সদর,upazila,Bhitargarh Fort,ভিতরগড় দুর্গ,archaeology,,,,
+Rangpur,Panchagarh,Panchagarh Sadar,রংপুর,পঞ্চগড়,পঞ্চগড় সদর,upazila,,রক মিউজিয়াম,museum,,,,
+Rangpur,Panchagarh,Tetulia,রংপুর,পঞ্চগড়,তেতুলিয়া,,Banglabandha Zero Point,বাংলাবান্ধা জিরো পয়েন্ট,border,,26.633162,88.414597,osm_en
+Rangpur,Rangpur,Rangpur Sadar,রংপুর,রংপুর,রংপুর সদর,upazila,Tajhat Palace,তাজহাট জমিদার বাড়ি,historical,,,,
+Rangpur,Rangpur,Rangpur Sadar,রংপুর,রংপুর,রংপুর সদর,upazila,Rangpur Zoo,রংপুর চিড়িয়াখানা,park,,25.755711,89.251912,osm_en
+Rangpur,Rangpur,Pirganj,রংপুর,রংপুর,পীরগঞ্জ,upazila,,ভিন্নজগত অ্যামিউজমেন্ট পার্ক,park,,,,
+Rangpur,Rangpur,Rangpur Sadar,রংপুর,রংপুর,রংপুর সদর,,Carmichael College,কারমাইকেল কলেজ,heritage,,,,
+Rangpur,Thakurgaon,Ranisankail,রংপুর,ঠাকুরগাঁও,রাণীশংকৈল,upazila,,নেকমরদ প্রত্নস্থান,archaeology,,,,
+Mymensingh,Jamalpur,Melandaha,ময়মনসিংহ,জামালপুর,মেলান্দহ,upazila,Gandhi Ashram,গান্ধী আশ্রম,heritage,,24.862845,89.866528,osm_bn
+Mymensingh,Mymensingh,Mymensingh Sadar,ময়মনসিংহ,ময়মনসিংহ,ময়মনসিংহ সদর,upazila,,বাংলাদেশ কৃষি বিশ্ববিদ্যালয় ক্যাম্পাস,campus,,,,
+Mymensingh,Mymensingh,Mymensingh Sadar,ময়মনসিংহ,ময়মনসিংহ,ময়মনসিংহ সদর,upazila,Zainul Abedin Sangrahashala,শিল্পাচার্য জয়নুল আবেদিন সংগ্রহশালা,museum,,,,
+Mymensingh,Mymensingh,Mymensingh Sadar,ময়মনসিংহ,ময়মনসিংহ,ময়মনসিংহ সদর,upazila,Alexander Castle,আলেকজান্ডার ক্যাসেল,historical,,,,
+Mymensingh,Mymensingh,Muktagachha,ময়মনসিংহ,ময়মনসিংহ,মুক্তাগাছা,upazila,Muktagacha Rajbari,মুক্তাগাছা জমিদার বাড়ি,historical,,,,
+Mymensingh,Mymensingh,Mymensingh Sadar,ময়মনসিংহ,ময়মনসিংহ,ময়মনসিংহ সদর,,Shashi Lodge,শশী লজ,historical,,,,
+Mymensingh,Netrokona,Durgapur,ময়মনসিংহ,নেত্রকোনা,দুর্গাপুর,upazila,,বিরিশিরি,nature,,,,
+Mymensingh,Netrokona,Durgapur,ময়মনসিংহ,নেত্রকোনা,দুর্গাপুর,upazila,Someshwari River,সোমেশ্বরী নদী,river,,,,
+Mymensingh,Netrokona,Durgapur,ময়মনসিংহ,নেত্রকোনা,দুর্গাপুর,,Chinamatir Pahar (White Clay Hills),চীনা মাটির পাহাড়,nature,,,,
+Mymensingh,Sherpur,Nalitabari,ময়মনসিংহ,শেরপুর,নালিতাবাড়ী,upazila,Modhutila Eco Park,মধুটিলা ইকোপার্ক,park,,,,
+Mymensingh,Sherpur,Nalitabari,ময়মনসিংহ,শেরপুর,নালিতাবাড়ী,upazila,Gajni Obokash,গজনী অবকাশ,park,,,,
+Barishal,Barguna,Taltali,বরিশাল,বরগুনা,তালতলী,upazila,,শুভ সন্ধ্যা সৈকত,beach,,,,
+Barishal,Barguna,Patharghata,বরিশাল,বরগুনা,পাথরঘাটা,upazila,,হরিণঘাটা পর্যটন এলাকা,forest,,,,
+Barishal,Barishal,Babuganj,বরিশাল,বরিশাল,বাবুগঞ্জ,upazila,Durgasagar,দুর্গাসাগর দীঘি,lake,,,,
+Barishal,Barishal,Babuganj,বরিশাল,বরিশাল,বাবুগঞ্জ,upazila,,লাকুটিয়া জমিদার বাড়ি,historical,,,,
+Barishal,Barishal,Wazirpur,বরিশাল,বরিশাল,উজিরপুর,upazila,Guthia Mosque,গুটিয়া মসজিদ,religious,,,,
+Barishal,Barishal,Wazirpur,বরিশাল,বরিশাল,উজিরপুর,upazila,,সাতলা শাপলা গ্রাম,wetland,,,,
+Barishal,Barishal,Barishal Sadar,বরিশাল,বরিশাল,বরিশাল সদর,,Oxford Mission Church,অক্সফোর্ড মিশন চার্চ,heritage,,,,
+Barishal,Bhola,Manpura,বরিশাল,ভোলা,মনপুরা,upazila,Monpura Island,মনপুরা দ্বীপ,island,,,,
+Barishal,Bhola,Charfasson,বরিশাল,ভোলা,চরফ্যাশন,,Char Kukri Mukri,চর কুকরি মুকরি,nature,,,,
+Barishal,Jhalokathi,Rajapur,বরিশাল,ঝালকাঠি,রাজাপুর,upazila,Bhimruli Floating Market,ভিমরুলি ভাসমান বাজার,floating_market,,,,
+Barishal,Patuakhali,Kalapara,বরিশাল,পটুয়াখালী,কলাপাড়া,upazila,Kuakata Sea Beach,কুয়াকাটা সমুদ্র সৈকত,beach,,21.813085,90.122647,osm_bn
+Barishal,Patuakhali,Kalapara,বরিশাল,পটুয়াখালী,কলাপাড়া,,Fatrar Char,ফাতরার চর,nature,,,,
+Barishal,Pirojpur,Nesarabad,বরিশাল,পিরোজপুর,নেছারাবাদ,upazila,,স্বরূপকাঠির পেয়ারা বাগান,orchard,,,,

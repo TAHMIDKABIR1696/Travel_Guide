@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name" translatable="false">Travelers</string>
+
+    <!-- Welcome screen (shown in both languages on purpose) -->
+    <string name="welcome_title" translatable="false">Welcome / স্বাগতম</string>
+    <string name="welcome_choose_language" translatable="false">Choose your language\nভাষা বেছে নিন</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_bangla" translatable="false">বাংলা</string>
+
+    <!-- Home -->
+    <string name="home_subtitle">Discover Bangladesh, starting with Dhaka</string>
+    <string name="browse_button">Browse Dhaka Attractions</string>
+    <string name="change_language">Change language</string>
+
+    <!-- List -->
+    <string name="list_title">Dhaka Attractions</string>
+    <string name="search_hint">Search by name or category</string>
+    <string name="list_empty">No attractions found.</string>
+
+    <!-- Categories. The array order must match FILTER_GROUPS in AttractionListActivity -->
+    <string-array name="category_filter_names">
+        <item>All</item>
+        <item>Historical</item>
+        <item>Cultural</item>
+        <item>Natural</item>
+    </string-array>
+    <string name="category_historical">Historical</string>
+    <string name="category_cultural">Cultural</string>
+    <string name="category_natural">Natural</string>
+    <string name="category_other">Other</string>
+
+    <!-- Detail screen -->
+    <string name="detail_no_image">No image yet</string>
+    <string name="detail_image_description">Photo of the attraction</string>
+    <string name="detail_label_location">Location</string>
+    <string name="detail_label_about">About</string>
+    <string name="detail_no_description">Description coming soon.</string>
+    <string name="detail_coordinates">Coordinates: %1$s, %2$s</string>
+    <string name="detail_no_coordinates">Exact coordinates are not available yet.</string>
+    <string name="button_open_map">Open in Maps</string>
+    <string name="map_search_by_name">No exact coordinates, so the map will search by name. Please check the result.</string>
+    <string name="map_app_not_found">No map app was found on this device.</string>
+    <string name="attraction_not_found">Attraction not found.</string>
+    <!-- Translator -->
+    <string name="translator_button">Translator</string>
+    <string name="translator_title">Translator</string>
+    <string name="translator_from">From</string>
+    <string name="translator_to">To</string>
+    <string name="translator_swap">Swap languages</string>
+    <string name="translator_input_hint">Type or speak here</string>
+    <string name="translator_speak">Speak</string>
+    <string name="translator_translate">Translate</string>
+    <string name="translator_result_hint">The translation will appear here</string>
+    <string name="translator_copy">Copy translation</string>
+    <string name="translator_note">Machine translation can contain mistakes. Please double-check important sentences.</string>
+    <string name="translator_downloading">Downloading language data (about 30 MB per language, first time only)…</string>
+    <string name="translator_translating">Translating…</string>
+    <string name="translator_download_failed">Could not download the language data. Check your internet connection and try again.</string>
+    <string name="translator_failed">Translation failed. Please try again.</string>
+    <string name="translator_enter_text">Please type or speak some text first.</string>
+    <string name="translator_speak_prompt">Speak now</string>
+    <string name="translator_speech_unavailable">Speech recognition is not available on this device.</string>
+    <string name="translator_nothing_to_copy">There is nothing to copy yet.</string>
+    <string name="translator_copied">Translation copied.</string>
+</resources>
