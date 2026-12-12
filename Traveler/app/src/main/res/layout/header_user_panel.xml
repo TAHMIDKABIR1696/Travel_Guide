@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/panel_phone"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/editPhone2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/panel_phone2"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/editAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/panel_address"
+        android:inputType="textPostalAddress|textMultiLine" />
+
+    <EditText
+        android:id="@+id/editAddress2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/panel_address2"
+        android:inputType="textPostalAddress|textMultiLine" />
+
+    <Button
+        android:id="@+id/buttonSaveDetails"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/panel_save" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/panel_history"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/buttonClearHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/panel_clear_history" />
+</LinearLayout>

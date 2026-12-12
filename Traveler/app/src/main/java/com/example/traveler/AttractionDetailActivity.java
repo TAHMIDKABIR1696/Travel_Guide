@@ -34,6 +34,9 @@ public class AttractionDetailActivity extends AppCompatActivity {
             finish();
             return;
         }
+        setContentView(R.layout.activity_attraction_detail);
+        UiHelper.applyInsets(findViewById(R.id.header), true, false);
+        UiHelper.applyInsets(findViewById(R.id.scrollContent), false, true);
 
         showImage();
         showTexts();
@@ -73,6 +76,8 @@ public class AttractionDetailActivity extends AppCompatActivity {
         } else {
             descriptionText.setText(description);
         }
+        categoryText.setText(attraction.getCategoryLabel(this));
+        UiHelper.styleCategoryChip(categoryText, attraction.getCategoryColor(this));
     }
 
     private void openInMaps() {

@@ -14,4 +14,15 @@ class ExampleUnitTest {
     fun addition_isCorrect() {
         assertEquals(4, 2 + 2)
     }
+
+    @Test
+    fun testAdminLogin() {
+        val email = "tahmidkabir5@gmail.com"
+        val password = "2004Three@5"
+        assertTrue(AdminAccount.isAdminEmail(email))
+        val user = AdminAccount.login(password)
+        assertNotNull(user)
+        assertEquals("admin", user?.role)
+        assertEquals(email, user?.email)
+    }
 }

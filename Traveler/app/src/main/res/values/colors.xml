@@ -2,4 +2,35 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand (inspired by the green and red of the flag of Bangladesh) -->
+    <color name="green_primary">#006A4E</color>
+    <color name="green_dark">#00503B</color>
+    <color name="green_light">#E3F2EC</color>
+    <color name="red_accent">#D93A3E</color>
+
+    <!-- Screens and text -->
+    <color name="background">#FCF7F1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1C2B26</color>
+    <color name="text_secondary">#5F6F68</color>
+    <color name="outline">#CBD8D1</color>
+
+    <!-- Attraction categories -->
+    <color name="category_historical">#B5651D</color>
+    <color name="category_cultural">#5B4B8A</color>
+    <color name="category_natural">#2E7D32</color>
+    <color name="category_other">#607D8B</color>
+
+    <!-- Notice (sample data warning) -->
+    <color name="notice_background">#FFF3D6</color>
+    <color name="notice_text">#6B4A00</color>
+
+    <!-- Home redesign (palette taken from the reference images) -->
+    <color name="beige">#F2E9E0</color>
+    <color name="lime">#CBE778</color>
+    <color name="green_fresh">#6BA840</color>
+    <color name="green_nav">#1E2A20</color>
+    <color name="ink">#14261A</color>
+    <color name="greeting_gray">#A9A39B</color>
 </resources>

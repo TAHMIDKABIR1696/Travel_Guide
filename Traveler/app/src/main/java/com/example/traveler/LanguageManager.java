@@ -12,8 +12,10 @@ public class LanguageManager {
     public static final String ENGLISH = "en";
     public static final String BANGLA = "bn";
 
+
     private static final String PREFS_NAME = "travelers_settings";
     private static final String KEY_LANGUAGE = "language";
+
 
     private static SharedPreferences prefs(Context context) {
         return context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE);
@@ -31,6 +33,7 @@ public class LanguageManager {
     public static boolean isBangla(Context context) {
         return BANGLA.equals(getLanguage(context));
     }
+
 
     /** Saves the choice and switches the app language right away. */
     public static void setLanguage(Context context, String languageCode) {

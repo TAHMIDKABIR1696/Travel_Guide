@@ -4,6 +4,8 @@ import android.content.Context;
 
 import java.util.Locale;
 
+import androidx.core.content.ContextCompat;
+
 /** One tourist attraction. Plain data plus a few helpers for showing it. */
 public class Attraction {
 
@@ -88,5 +90,17 @@ public class Attraction {
         if (part.isEmpty()) return;
         if (text.length() > 0) text.append(", ");
         text.append(part);
+    }
+    public int getCategoryColor(Context context) {
+        switch (categoryGroup) {
+            case CategoryMapper.HISTORICAL:
+                return ContextCompat.getColor(context, R.color.category_historical);
+            case CategoryMapper.CULTURAL:
+                return ContextCompat.getColor(context, R.color.category_cultural);
+            case CategoryMapper.NATURAL:
+                return ContextCompat.getColor(context, R.color.category_natural);
+            default:
+                return ContextCompat.getColor(context, R.color.category_other);
+        }
     }
 }

@@ -9,6 +9,9 @@
 
     <!-- Home -->
     <string name="home_subtitle">Discover Bangladesh, starting with Dhaka</string>
+    <string name="home_browse_subtitle">Historical, cultural and natural places</string>
+    <string name="home_translator_subtitle">Text and voice translation</string>
+    <string name="home_language_subtitle">Current language: %1$s</string>
     <string name="browse_button">Browse Dhaka Attractions</string>
     <string name="change_language">Change language</string>
 
@@ -18,6 +21,7 @@
     <string name="list_empty">No attractions found.</string>
 
     <!-- Categories. The array order must match FILTER_GROUPS in AttractionListActivity -->
+    <string name="category_all">All</string>
     <string-array name="category_filter_names">
         <item>All</item>
         <item>Historical</item>
@@ -39,6 +43,12 @@
     <string name="detail_no_coordinates">Exact coordinates are not available yet.</string>
     <string name="button_open_map">Open in Maps</string>
     <string name="map_search_by_name">No exact coordinates, so the map will search by name. Please check the result.</string>
+    <string name="audio_title">Audio Guide</string>
+    <string name="audio_no_text">No audio available for this attraction.</string>
+    <string name="audio_play">Play</string>
+    <string name="audio_pause">Pause</string>
+    <string name="audio_resume">Resume</string>
+    <string name="audio_stop">Stop</string>
     <string name="map_app_not_found">No map app was found on this device.</string>
     <string name="attraction_not_found">Attraction not found.</string>
     <!-- Translator -->
@@ -62,4 +72,243 @@
     <string name="translator_speech_unavailable">Speech recognition is not available on this device.</string>
     <string name="translator_nothing_to_copy">There is nothing to copy yet.</string>
     <string name="translator_copied">Translation copied.</string>
+    <!-- Home: slider and bubble -->
+    <string name="bubble_message">How can we help you, Traveler?</string>
+    <string name="slider_image_description">Photo of Bangladesh</string>
+
+    <!-- Account -->
+    <string name="account_title_guest">Sign in or create an account</string>
+    <string name="account_subtitle_guest">You are browsing as a guest</string>
+    <string name="account_title_logged_in">Hi, %1$s</string>
+    <string name="account_subtitle_logged_in">Tap to see your account</string>
+    <string name="profile_sign_out">Sign out</string>
+    <string name="profile_close">Close</string>
+
+    <!-- Sign in / create account -->
+    <string name="auth_title_login">Sign in</string>
+    <string name="auth_title_register">Create account</string>
+    <string name="auth_name_hint">Your name</string>
+    <string name="auth_email_hint">Email</string>
+    <string name="auth_password_hint">Password</string>
+    <string name="auth_confirm_hint">Confirm password</string>
+    <string name="auth_button_login">Sign in</string>
+    <string name="auth_button_register">Create account</string>
+    <string name="auth_switch_to_register">New here? Create an account</string>
+    <string name="auth_switch_to_login">Already have an account? Sign in</string>
+    <string name="auth_guest">Continue as guest</string>
+    <string name="auth_please_wait">Please wait…</string>
+    <string name="auth_welcome">Welcome, %1$s!</string>
+    <string name="auth_error_name">Please enter your name.</string>
+    <string name="auth_error_email">Please enter a valid email address.</string>
+    <string name="auth_error_password_short">Use at least 6 characters.</string>
+    <string name="auth_error_password_empty">Please enter your password.</string>
+    <string name="auth_error_password_mismatch">The passwords do not match.</string>
+    <string name="auth_error_email_taken">This email is already registered.</string>
+    <string name="auth_error_wrong_credentials">Wrong email or password.</string>
+    <string name="auth_error_generic">Something went wrong. Please try again.</string>
+
+    <!-- Home: hotels -->
+    <string name="home_hotels_title">Explore Hotels in Dhaka</string>
+    <string name="home_hotels_subtitle">Browse hotels and compare room prices</string>
+
+    <!-- Hotel list -->
+    <string name="hotel_list_title">Hotels</string>
+    <string name="hotel_search_hint">Search by hotel name or location</string>
+    <string name="hotel_sample_notice">Sample data: these hotels come from an international file. They are not verified hotels in Dhaka, and the currency of the prices is not confirmed.</string>
+    <string name="hotel_filters">Filters</string>
+    <string name="hotel_filters_count">Filters (%1$d)</string>
+    <string name="hotel_clear_filters">Clear filters</string>
+    <string name="hotel_result_count">Hotels: %1$s</string>
+    <string name="hotel_result_count_filtered">Hotels: %1$s of %2$s</string>
+    <string name="hotel_empty">No hotels match your search or filters.</string>
+    <string name="hotel_retry">Try again</string>
+    <string name="hotel_error_file_missing">The hotel file was not found in the app.</string>
+    <string name="hotel_error_no_hotels">The hotel file has no usable hotel records.</string>
+    <string name="hotel_error_read">The hotel file could not be read.</string>
+    <string-array name="hotel_sort_options">
+        <item>Default order</item>
+        <item>Lowest price</item>
+        <item>Highest price</item>
+        <item>Highest rating</item>
+    </string-array>
+
+    <!-- Hotel card -->
+    <string name="hotel_not_rated">Not rated yet</string>
+    <string name="hotel_price_missing">Price not available</string>
+    <string name="hotel_price_caption">Listed price</string>
+    <string name="hotel_price_caption_unknown_currency">Listed price · currency not specified</string>
+    <plurals name="hotel_reviews">
+        <item quantity="one">%1$s review</item>
+        <item quantity="other">%1$s reviews</item>
+    </plurals>
+
+    <!-- Hotel filters -->
+    <string name="filter_title">Filters</string>
+    <string name="filter_price_min">Minimum price</string>
+    <string name="filter_price_max">Maximum price</string>
+    <string name="filter_rating">Minimum rating</string>
+    <string name="filter_location">Location</string>
+    <string name="filter_room_type">Room type</string>
+    <string name="filter_any_room_type">Any room type</string>
+    <string name="filter_apply">Apply</string>
+    <string name="filter_clear">Clear filters</string>
+    <string name="filter_error_number">Enter a valid number.</string>
+    <string name="filter_error_range">The minimum price is higher than the maximum price.</string>
+    <string-array name="hotel_rating_options">
+        <item>Any rating</item>
+        <item>6 and above</item>
+        <item>7 and above</item>
+        <item>8 and above</item>
+        <item>9 and above</item>
+    </string-array>
+
+    <!-- Home: header -->
+    <string name="greeting_morning">Good Morning,</string>
+    <string name="greeting_afternoon">Good Afternoon,</string>
+    <string name="greeting_evening">Good Evening,</string>
+    <string name="greeting_name_default">Traveler!</string>
+    <string name="greeting_name_format">%1$s!</string>
+    <string name="home_location_name">Dhaka, Bangladesh</string>
+    <string name="home_location_title">Location</string>
+    <string name="home_location_message">Dhaka is the only location available right now. More places will be added later.</string>
+    <string name="home_notifications_title">Notifications</string>
+    <string name="home_notifications_empty">You have no notifications yet.</string>
+    <string name="common_ok">OK</string>
+
+    <!-- Home: search -->
+    <string name="home_search_hint">Search attractions, hotels, destinations</string>
+    <string name="home_filter_title">Search in</string>
+    <string name="search_scope_attractions">Attractions</string>
+    <string name="search_scope_hotels">Hotels</string>
+    <string name="search_scope_destinations">Travel destinations</string>
+    <string name="search_type_to_search">Type to search attractions, hotels and travel destinations.</string>
+    <string name="search_no_results">No results found for %1$s.</string>
+    <string name="search_section_attractions">Attractions (%1$d)</string>
+    <string name="search_section_hotels">Hotels (%1$d)</string>
+    <string name="search_section_destinations">Travel destinations (%1$d)</string>
+    <string name="search_destination_subtitle">Travel destination</string>
+
+    <!-- Home: categories, destinations, navigation -->
+    <string name="category_explore">Explore</string>
+    <string name="category_hotels">Hotels</string>
+    <string name="category_travel">Travel</string>
+    <string name="category_translator">Translator</string>
+    <string name="home_popular_title">Popular Destinations</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_destinations_empty">Destinations will appear here.</string>
+    <string name="home_next_step">This part is added in the next step.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_my_travel">My Travel</string>
+    <string name="nav_profile">Profile</string>
+    <string name="profile_guest_name">Guest</string>
+
+    <string name="panel_button_admin">Admin panel</string>
+    <string name="panel_button_account">My account</string>
+    <string name="panel_admin_title">Manage attractions</string>
+    <string name="panel_edit_title">Attraction details</string>
+    <string name="panel_user_title">My account</string>
+    <string name="panel_add">Add new attraction</string>
+    <string name="panel_search">Search attractions</string>
+    <string name="panel_name_en">Name (English)</string>
+    <string name="panel_name_bn">Name (Bangla)</string>
+    <string name="panel_area_en">Area (English)</string>
+    <string name="panel_area_bn">Area (Bangla)</string>
+    <string name="panel_description_en">Description (English)</string>
+    <string name="panel_description_bn">Description (Bangla)</string>
+    <string name="panel_latitude">Latitude (optional)</string>
+    <string name="panel_longitude">Longitude (optional)</string>
+    <string name="panel_photo">Upload photo</string>
+    <string name="panel_save">Save</string>
+    <string name="panel_delete">Delete</string>
+    <string name="panel_cancel">Cancel</string>
+    <string name="panel_delete_question">Delete %1$s? This cannot be undone.</string>
+    <string name="panel_saved">Saved</string>
+    <string name="panel_save_failed">Could not save</string>
+    <string name="panel_photo_failed">Could not read that photo</string>
+    <string name="panel_required">Required</string>
+    <string name="panel_bad_coordinates">Enter both coordinates correctly, or leave both empty</string>
+    <string name="panel_phone">Phone number</string>
+    <string name="panel_phone2">Second phone number</string>
+    <string name="panel_address">Home address</string>
+    <string name="panel_address2">Other address</string>
+    <string name="panel_bad_phone">Enter a valid phone number</string>
+    <string name="panel_history">Search history</string>
+    <string name="panel_clear_history">Clear history</string>
+    <string name="travel_title">Travel</string>
+    <string name="travel_bus">Bus</string>
+    <string name="travel_train">Train</string>
+    <string name="travel_air">Plane</string>
+    <string name="travel_from">From</string>
+    <string name="travel_to">To</string>
+    <string name="travel_swap">Swap</string>
+    <string name="travel_passengers">Passengers</string>
+    <string name="travel_search">Search trips</string>
+    <string name="travel_my">My Travel</string>
+    <string name="travel_sample_notice">SAMPLE results. These are not real schedules or prices.</string>
+    <string name="travel_same_city">Choose two different cities.</string>
+    <string name="travel_none">No sample %1$s trips for these cities.</string>
+    <string name="travel_price_each">%1$s per person (sample)</string>
+    <string name="travel_total">%1$d passenger(s): %2$s in total (sample)</string>
+    <string name="travel_save_title">Save booking request?</string>
+    <string name="travel_save_button">Save request</string>
+    <string name="travel_request_note">This only saves a request on this phone. No ticket is bought and nothing is confirmed by any company.</string>
+    <string name="travel_sign_in_first">Sign in with a traveler account first.</string>
+    <string name="travel_admin_cannot">The admin account cannot save travel requests.</string>
+    <string name="travel_saved">Request saved on this phone</string>
+    <string name="travel_no_bookings">No saved requests yet.</string>
+    <string name="travel_booking_title">Booking request</string>
+    <string name="travel_status">Status: request saved. NOT confirmed by any provider. No booking reference.</string>
+    <string name="travel_remove">Remove</string>
+    <string name="admin_home_title">Admin panel</string>
+    <string name="admin_attractions">Attractions</string>
+    <string name="admin_hotels">Hotels</string>
+    <string name="admin_trips">Travel trips</string>
+    <string name="admin_bookings">Travel requests</string>
+    <string name="admin_users">Users</string>
+    <string name="admin_add_hotel">Add new hotel</string>
+    <string name="admin_restore_deleted">Restore deleted hotels</string>
+    <string name="admin_restore_confirm">Bring back every hotel the admin deleted?</string>
+    <string name="admin_restore_original">Restore original</string>
+    <string name="admin_hotel_details">Hotel details</string>
+    <string name="admin_hotel_name">Hotel name</string>
+    <string name="admin_hotel_location">Location</string>
+    <string name="admin_hotel_rating">Rating (0 to 10, optional)</string>
+    <string name="admin_hotel_rating_label">Rating label, for example Very Good</string>
+    <string name="admin_hotel_reviews">Number of reviews (optional)</string>
+    <string name="admin_hotel_room_note">Room offer (this changes the first room of the hotel):</string>
+    <string name="admin_hotel_room_type">Room type</string>
+    <string name="admin_hotel_bed_type">Bed type</string>
+    <string name="admin_hotel_price">Price (optional)</string>
+    <string name="admin_bad_number">Enter a valid number</string>
+    <string name="admin_add_trip">Add new trip</string>
+    <string name="admin_trip_note">Your trips are shown on the Travel screen together with the sample trips.</string>
+    <string name="admin_trip_details">Trip details</string>
+    <string name="admin_trip_operator">Operator name</string>
+    <string name="admin_trip_class">Class, for example AC</string>
+    <string name="admin_trip_depart">Departure time (HH:mm)</string>
+    <string name="admin_trip_arrive">Arrival time (HH:mm)</string>
+    <string name="admin_trip_price">Price per person</string>
+    <string name="admin_trip_date">Date yyyy-MM-dd (empty = every day)</string>
+    <string name="admin_trip_every_day">every day</string>
+    <string name="admin_trip_bad_time">Time must look like 08:30</string>
+    <string name="admin_trip_bad_date">Date must look like 2026-12-25</string>
+    <string name="admin_trip_same_city">Choose two different cities</string>
+    <string name="admin_bookings_note">Tap a request to change its status or delete it.</string>
+    <string name="admin_set_pending">Mark as pending</string>
+    <string name="admin_set_confirmed">Mark as confirmed</string>
+    <string name="admin_set_cancelled">Mark as cancelled</string>
+    <string name="admin_request_delete">Delete request</string>
+    <string name="admin_no_users">No travelers have registered yet.</string>
+    <string name="admin_user_edit_name">Change name</string>
+    <string name="admin_user_reset_password">Reset password</string>
+    <string name="admin_user_new_password">New password (6 or more characters)</string>
+    <string name="admin_user_password_short">Use at least 6 characters</string>
+    <string name="admin_password_changed">Password changed</string>
+    <string name="admin_user_delete_question">Delete %1$s and everything saved for this traveler? This cannot be undone.</string>
+    <string name="status_pending">Pending</string>
+    <string name="status_confirmed">Confirmed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="travel_status_confirmed">Status: confirmed by the admin. This is a prototype, not a real ticket.</string>
+    <string name="travel_status_cancelled">Status: cancelled.</string>
 </resources>

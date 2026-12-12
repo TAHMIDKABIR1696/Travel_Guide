@@ -12,7 +12,24 @@ import java.util.Map;
 public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String DATABASE_NAME = "travelers.db";
-    private static final int DATABASE_VERSION = 1;
+    private static final int DATABASE_VERSION = 4;
+    private static final String CREATE_PROFILES =
+            "CREATE TABLE IF NOT EXISTS user_profiles ("
+                    + "user_id INTEGER PRIMARY KEY, "
+                    + "phone TEXT, phone2 TEXT, address TEXT, address2 TEXT)";
+
+    private static final String CREATE_HISTORY =
+            "CREATE TABLE IF NOT EXISTS search_history ("
+                    + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                    + "user_id INTEGER NOT NULL, "
+                    + "query TEXT NOT NULL)";
+    private static final String CREATE_BOOKINGS =
+            "CREATE TABLE IF NOT EXISTS bookings ("
+                    + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                    + "user_id INTEGER NOT NULL, mode TEXT, from_city TEXT, to_city TEXT, "
+                    + "travel_date TEXT, operator TEXT, class_name TEXT, "
+                    + "depart_min INTEGER, arrive_min INTEGER, "
+                    + "passengers INTEGER, total_price INTEGER)";
     private static final String CSV_FILE_NAME = "tour_spots_dataset.csv";
 
     // Table: attractions
@@ -74,10 +91,24 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String CREATE_SAVED_PLACES =
             "CREATE TABLE saved_places ("
+                    + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
                     + "user_id INTEGER NOT NULL, "
                     + "attraction_id INTEGER NOT NULL, "
-                    + "status TEXT NOT NULL, "
-                    + "PRIMARY KEY (user_id, attraction_id, status))";
+                    + "status TEXT)";
+
+    private static final String CREATE_HOTEL_CHANGES =
+            "CREATE TABLE IF NOT EXISTS hotel_changes ("
+                    + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                    + "csv_id INTEGER NOT NULL DEFAULT 0, action TEXT NOT NULL, "
+                    + "name TEXT, location TEXT, rating REAL, rating_label TEXT, reviews INTEGER, "
+                    + "room_type TEXT, bed_type TEXT, price REAL)";
+
+    private static final String CREATE_ADMIN_TRIPS =
+            "CREATE TABLE IF NOT EXISTS admin_trips ("
+                    + "id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                    + "mode TEXT NOT NULL, from_city TEXT NOT NULL, to_city TEXT NOT NULL, "
+                    + "operator TEXT, class_name TEXT, depart_min INTEGER, arrive_min INTEGER, "
+                    + "price INTEGER, date_key TEXT NOT NULL DEFAULT '')";
 
     private static DatabaseHelper instance;
 
@@ -101,12 +132,41 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         db.execSQL(CREATE_ATTRACTIONS);
         db.execSQL(CREATE_USERS);
         db.execSQL(CREATE_SAVED_PLACES);
+        db.execSQL(CREATE_PROFILES);
+        db.execSQL(CREATE_HISTORY);
+        db.execSQL(CREATE_BOOKINGS);
+        db.execSQL(CREATE_HOTEL_CHANGES);
+        db.execSQL(CREATE_ADMIN_TRIPS);
         importAttractionsFromCsv(db);
     }
 
+
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        // Prototype: no upgrades needed yet
+        if (oldVersion < 2) {
+            db.execSQL(CREATE_PROFILES);
+            db.execSQL(CREATE_HISTORY);
+        }
+        if (oldVersion < 3) {
+            db.execSQL(CREATE_BOOKINGS);   // already includes the status column
+        }
+        if (oldVersion == 3) {
+            db.execSQL("ALTER TABLE bookings ADD COLUMN status TEXT NOT NULL DEFAULT 'pending'");
+        }
+        if (oldVersion < 4) {
+            db.execSQL(CREATE_HOTEL_CHANGES);
+            db.execSQL(CREATE_ADMIN_TRIPS);
+        }
+    }
+
+    @Override
+    public void onDowngrade(SQLiteDatabase db, int oldVersion, int newVersion) {
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_ATTRACTIONS);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_USERS);
+        db.execSQL("DROP TABLE IF EXISTS saved_places");
+        db.execSQL("DROP TABLE IF EXISTS user_profiles");
+        db.execSQL("DROP TABLE IF EXISTS search_history");
+        onCreate(db);
     }
 
     private void importAttractionsFromCsv(SQLiteDatabase db) {

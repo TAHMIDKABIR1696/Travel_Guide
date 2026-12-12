@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/green_dark"
+        android:padding="16dp"
+        android:text="@string/panel_edit_title"
+        android:textColor="@color/white"
+        android:textSize="22sp" />
+
+    <ScrollView
+        android:id="@+id/content"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <EditText
+                android:id="@+id/editNameEn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_name_en"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/editNameBn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_name_bn"
+                android:inputType="text" />
+
+            <Spinner
+                android:id="@+id/spinnerCategory"
+                android:layout_width="match_parent"
+                android:layout_height="48dp" />
+
+            <EditText
+                android:id="@+id/editAreaEn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_area_en"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/editAreaBn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_area_bn"
+                android:inputType="text" />
+
+            <EditText
+                android:id="@+id/editDescriptionEn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_description_en"
+                android:inputType="textMultiLine"
+                android:minLines="3" />
+
+            <EditText
+                android:id="@+id/editDescriptionBn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_description_bn"
+                android:inputType="textMultiLine"
+                android:minLines="3" />
+
+            <EditText
+                android:id="@+id/editLatitude"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_latitude"
+                android:inputType="numberDecimal|numberSigned" />
+
+            <EditText
+                android:id="@+id/editLongitude"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/panel_longitude"
+                android:inputType="numberDecimal|numberSigned" />
+
+            <ImageView
+                android:id="@+id/imagePreview"
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:contentDescription="@null"
+                android:scaleType="centerCrop" />
+
+            <Button
+                android:id="@+id/buttonPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/panel_photo" />
+
+            <Button
+                android:id="@+id/buttonSave"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/panel_save" />
+
+            <Button
+                android:id="@+id/buttonDelete"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/panel_delete" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

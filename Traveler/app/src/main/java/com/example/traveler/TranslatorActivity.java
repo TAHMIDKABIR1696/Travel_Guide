@@ -75,7 +75,8 @@ public class TranslatorActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_translator);
-
+        UiHelper.applyInsets(findViewById(R.id.header), true, false);
+        UiHelper.applyInsets(findViewById(R.id.scrollContent), false, true);
         sourceSpinner = findViewById(R.id.spinnerSource);
         targetSpinner = findViewById(R.id.spinnerTarget);
         inputEdit = findViewById(R.id.editInput);
@@ -120,7 +121,7 @@ public class TranslatorActivity extends AppCompatActivity {
         }
     }
 
-    // A language is kept only if ML Kit recognizes its tag, so a wrong tag can never crash the app
+
     private List<LanguageOption> buildLanguageList() {
         String[][] candidates = {
                 // display name, ML Kit tag, speech recognition tag

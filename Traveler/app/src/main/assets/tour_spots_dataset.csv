@@ -1,7 +1,7 @@
 ﻿division_en,district_en,upazila_en,division_bn,district_bn,upazila_bn,area_type,spot_name_en,spot_name_bn,category,description,latitude,longitude,coord_source
-Dhaka,Dhaka,Lalbagh,ঢাকা,ঢাকা,লালবাগ,thana,Lalbagh Fort,লালবাগ কেল্লা,historical,,23.718839,90.388349,osm_bn
+Dhaka,Dhaka,Lalbagh,ঢাকা,ঢাকা,লালবাগ,thana,Lalbagh Fort,লালবাগ কেল্লা,historical,"Lalbagh Fort, a 17th-century Mughal fort complex in Old Dhaka, Bangladesh, was initiated in 1678 by Subahdar Muhammad Shah. The incomplete yet impressive structure comprises three main buildings: a mosque, a tomb, and an audience hall. The fort's architecture reflects the grandeur of Mughal rule with its minarets and domes.",23.718839,90.388349,osm_bn
 Dhaka,Dhaka,Lalbagh,ঢাকা,ঢাকা,লালবাগ,thana,Dhakeshwari Temple,ধাকেশ্বরী মন্দির,religious,,,,
-Dhaka,Dhaka,Kotwali,ঢাকা,ঢাকা,কোতোয়ালী,thana,Ahsan Manzil,আহসান মঞ্জিল,historical,,23.708554,90.40615,osm_en
+Dhaka,Dhaka,Kotwali,ঢাকা,ঢাকা,কোতোয়ালী,thana,Ahsan Manzil,আহসান মঞ্জিল,historical,"Ahsan Manzil Museum, also known as the Pink Palace, is a stunning 19th-century palace that served as the official residence of the Nawabs of Dhaka. This iconic pink palace showcases a blend of Mughal and European architectural styles, featuring a dome and period furnishings. Situated on the banks of the Buriganga River, it boasts a beautiful garden with lush greenery.",23.708554,90.40615,osm_en
 Dhaka,Dhaka,Kotwali,ঢাকা,ঢাকা,কোতোয়ালী,thana,Armenian Church,আর্মেনিয়ান চার্চ,heritage,,,,
 Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,thana,Ramna Park,রমনা পার্ক,park,,23.737848,90.400714,osm_bn
 Dhaka,Dhaka,Shahbagh,ঢাকা,ঢাকা,শাহবাগ,thana,Shaheed Minar,শহীদ মিনার,memorial,,,,

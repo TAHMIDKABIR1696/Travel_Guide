@@ -48,7 +48,25 @@
         <activity
             android:name=".TranslatorActivity"
             android:exported="false" />
+        <activity android:name=".AuthActivity" android:exported="false" />
 
+        <activity android:name=".HotelListActivity" android:exported="false" />
+
+        <activity android:name=".GlobalSearchActivity" android:exported="false" />
+        <activity android:name=".AdminActivity" android:exported="false" />
+        <activity android:name=".AdminEditActivity" android:exported="false"
+            android:configChanges="orientation|screenSize|keyboardHidden" />
+        <activity android:name=".UserPanelActivity" android:exported="false" />
+
+        <activity android:name=".TravelActivity" android:exported="false" />
+        <activity android:name=".MyTravelActivity" android:exported="false" />
+        <activity android:name=".AdminHomeActivity" android:exported="false" />
+        <activity android:name=".AdminHotelsActivity" android:exported="false" />
+        <activity android:name=".AdminHotelEditActivity" android:exported="false" />
+        <activity android:name=".AdminTripsActivity" android:exported="false" />
+        <activity android:name=".AdminTripEditActivity" android:exported="false" />
+        <activity android:name=".AdminBookingsActivity" android:exported="false" />
+        <activity android:name=".AdminUsersActivity" android:exported="false" />
     </application>
 
 </manifest>

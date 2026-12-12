@@ -9,7 +9,7 @@ import android.widget.TextView;
 
 import java.util.List;
 
-/** Connects the list of attractions to the rows shown on screen. */
+/** Connects the list of attractions to the cards shown on screen. */
 public class AttractionAdapter extends ArrayAdapter<Attraction> {
 
     public AttractionAdapter(Context context, List<Attraction> attractions) {
@@ -26,10 +26,15 @@ public class AttractionAdapter extends ArrayAdapter<Attraction> {
 
         Attraction attraction = getItem(position);
         boolean bangla = LanguageManager.isBangla(getContext());
+        int categoryColor = attraction.getCategoryColor(getContext());
 
+        View accentStrip = rowView.findViewById(R.id.viewAccent);
         TextView nameText = rowView.findViewById(R.id.textName);
         TextView secondNameText = rowView.findViewById(R.id.textSecondName);
-        TextView infoText = rowView.findViewById(R.id.textInfo);
+        TextView categoryText = rowView.findViewById(R.id.textCategory);
+        TextView areaText = rowView.findViewById(R.id.textArea);
+
+        accentStrip.setBackgroundColor(categoryColor);
 
         nameText.setText(attraction.getName(bangla));
 
@@ -37,8 +42,10 @@ public class AttractionAdapter extends ArrayAdapter<Attraction> {
         secondNameText.setText(secondName);
         secondNameText.setVisibility(secondName.isEmpty() ? View.GONE : View.VISIBLE);
 
-        infoText.setText(attraction.getCategoryLabel(getContext())
-                + "  •  " + attraction.getAreaText(bangla));
+        categoryText.setText(attraction.getCategoryLabel(getContext()));
+        UiHelper.styleCategoryChip(categoryText, categoryColor);
+
+        areaText.setText(attraction.getAreaText(bangla));
 
         return rowView;
     }
